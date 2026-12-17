@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Source reports and text extracted from them (public documents, not redistributed here)
+*.pdf
+data/
+cache/
+index_data/
+
+# Generated indexes and cached model output (rebuilt by the pipeline)
+chroma_db/
+llm_cache/
+
+# Local model and tool caches
+.cache/
+.streamlit/secrets.toml
+
+# Backups, logs and editor files
+*.bak
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
