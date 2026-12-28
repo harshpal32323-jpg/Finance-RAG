@@ -19,7 +19,7 @@ cache/
 index_data/
 
 # Generated indexes and cached model output (rebuilt by the pipeline)
-chroma_db/
+
 llm_cache/
 
 # Local model and tool caches
@@ -36,3 +36,4 @@ Thumbs.db
 
 PROJECT_REVIEW_AND_INTERVIEW.md
 E:\Python Practice folder\Finance RAG\project\PROJECT_REVIEW_AND_INTERVIEW_PREP.md
+project/chroma_db/

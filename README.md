@@ -4,7 +4,7 @@ A retrieval-augmented question-answering app over three annual reports of Aditya
 
 > The reports are public documents. This is a portfolio project, not financial advice. Check every figure against the cited page before relying on it.
 
-![The app answering "What was the consolidated profit after tax in FY25?" with a page citation](src.docs_app.png)
+![The app answering "What was the consolidated profit after tax in FY25?" with a page citation](project/src/docs_app.png)
 
 ## What it does
 
