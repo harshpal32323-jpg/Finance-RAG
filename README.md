@@ -1,5 +1,7 @@
 # Finance RAG: question answering over Aditya Birla Capital annual reports
 
+**Live app:** https://finance-rag-harshal-baghel.streamlit.app/
+
 A retrieval-augmented question-answering app over three annual reports of Aditya Birla Capital Limited (FY2023-24, FY2024-25 and FY2025-26, about 1,650 pages in total). You ask a question in plain English, optionally pin the fiscal years and the standalone or consolidated basis, and get an answer with PDF page citations you can check against the source.
 
 > The reports are public documents. This is a portfolio project, not financial advice. Check every figure against the cited page before relying on it.
